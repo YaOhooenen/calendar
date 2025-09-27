@@ -25,11 +25,11 @@ class Program
 
         if (days[day - 1] == 6 || days[day - 1] == 7)
         {
-            Console.WriteLine("Выбранный день - выходной");
+            Console.WriteLine("Это выходной");
         }
         else
         {
-            Console.WriteLine("Выбранный день - рабочий");
+            Console.WriteLine("Это рабочий день");
         }
     }
 }
